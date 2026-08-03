@@ -16,7 +16,8 @@ $--color-transition-base: color .2s cubic-bezier(.645,.045,.355,1) !default;
 /* Color
 -------------------------- */
 /// color|1|Brand Color|0
-$--color-primary: #B30500 !default;
+$--color-primary: #454A52 !default;
+$--color-primary-hover: #3A3E45 !default;
 /// color|1|Background Color|4
 $--color-white: #FFFFFF !default;
 /// color|1|Background Color|4
@@ -33,11 +34,11 @@ $--color-primary-light-9: mix($--color-white, $--color-primary, 90%) !default; /
 /// color|1|Functional Color|1
 $--color-success: #4CAF50 !default;
 /// color|1|Functional Color|1
-$--color-warning: #FFC107 !default;
+$--color-warning: #FF9800 !default;
 /// color|1|Functional Color|1
 $--color-danger: #E53935 !default;
 /// color|1|Functional Color|1
-$--color-info: #8C8C8C !default;
+$--color-info: rgba(69,74,82,0.45) !default;
 
 $--color-success-light: mix($--color-white, $--color-success, 80%) !default;
 $--color-warning-light: mix($--color-white, $--color-warning, 80%) !default;
@@ -49,30 +50,30 @@ $--color-warning-lighter: mix($--color-white, $--color-warning, 90%) !default;
 $--color-danger-lighter: mix($--color-white, $--color-danger, 90%) !default;
 $--color-info-lighter: mix($--color-white, $--color-info, 90%) !default;
 /// color|1|Font Color|2
-$--color-text-primary: #262626 !default;
+$--color-text-primary: rgba(69,74,82,0.95) !default;
 /// color|1|Font Color|2
-$--color-text-regular: #595959 !default;
+$--color-text-regular: rgba(69,74,82,0.65) !default;
 /// color|1|Font Color|2
-$--color-text-secondary: #262626 !default;
+$--color-text-secondary: rgba(69,74,82,0.40) !default;
 /// color|1|Font Color|2
-$--color-text-placeholder: #8C8C8C  !default;
+$--color-text-placeholder: rgba(69,74,82,0.35)  !default;
 /// color|1|Border Color|3
-$--border-color-base: #D9D9D9 !default;
+$--border-color-base: rgba(69,74,82,0.2) !default;
 /// color|1|Border Color|3
-$--border-color-light: #E4E7ED !default;
+$--border-color-light: rgba(69,74,82,0.08) !default;
 /// color|1|Border Color|3
-$--border-color-lighter: #EBEEF5 !default;
+$--border-color-lighter: rgba(69,74,82,0.08) !default;
 /// color|1|Border Color|3
-$--border-color-extra-light: #F2F6FC !default;
+$--border-color-extra-light: rgba(69,74,82,0.12) !default;
 
 // Background
 /// color|1|Background Color|4
-$--background-color-base: #F5F7FA !default;
+$--background-color-base: #EBEDF0 !default;
 
 /* Link
 -------------------------- */
-$--link-color: $--color-primary-light-2 !default;
-$--link-hover-color: $--color-primary !default;
+$--link-color: $--color-primary !default;
+$--link-hover-color: $--color-primary-hover !default;
 
 /* Border
 -------------------------- */
@@ -81,9 +82,9 @@ $--border-style-base: solid !default;
 $--border-color-hover: $--color-text-placeholder !default;
 $--border-base: $--border-width-base $--border-style-base $--border-color-base !default;
 /// borderRadius|1|Radius|0
-$--border-radius-base: 4px !default;
+$--border-radius-base: 6px !default;
 /// borderRadius|1|Radius|0
-$--border-radius-small: 2px !default;
+$--border-radius-small: 4px !default;
 /// borderRadius|1|Radius|0
 $--border-radius-circle: 100% !default;
 /// borderRadius|1|Radius|0
@@ -106,7 +107,7 @@ $--fill-base: $--color-white !default;
 $--font-path: 'fonts' !default;
 $--font-display: 'auto' !default;
 /// fontSize|1|Font Size|0
-$--font-size-extra-large: 20px !default;
+$--font-size-extra-large: 24px !default;
 /// fontSize|1|Font Size|0
 $--font-size-large: 18px !default;
 /// fontSize|1|Font Size|0
@@ -125,7 +126,7 @@ $--font-weight-secondary: 100 !default;
 $--font-line-height-primary: 24px !default;
 /// fontLineHeight|1|Line Height|2
 $--font-line-height-secondary: 16px !default;
-$--font-color-disabled-base: #bbb !default;
+$--font-color-disabled-base: $--color-text-placeholder !default;
 /* Size
 -------------------------- */
 $--size-base: 14px !default;
@@ -144,7 +145,7 @@ $--disabled-border-base: $--border-color-light !default;
 
 /* Icon
 -------------------------- */
-$--icon-color: #666 !default;
+$--icon-color: $--color-text-secondary !default;
 $--icon-color-base: $--color-info !default;
 
 /* Checkbox
@@ -183,13 +184,13 @@ $--checkbox-input-border-color-hover: $--color-primary !default;
 /// height||Other|4
 $--checkbox-bordered-height: 40px !default;
 /// padding||Spacing|3
-$--checkbox-bordered-padding: 9px 20px 9px 10px !default;
+$--checkbox-bordered-padding: 8px 16px 8px 12px !default;
 /// padding||Spacing|3
-$--checkbox-bordered-medium-padding: 7px 20px 7px 10px !default;
+$--checkbox-bordered-medium-padding: 8px 16px 8px 12px !default;
 /// padding||Spacing|3
-$--checkbox-bordered-small-padding: 5px 15px 5px 10px !default;
+$--checkbox-bordered-small-padding: 4px 12px 4px 8px !default;
 /// padding||Spacing|3
-$--checkbox-bordered-mini-padding: 3px 15px 3px 10px !default;
+$--checkbox-bordered-mini-padding: 4px 12px 4px 8px !default;
 $--checkbox-bordered-medium-input-height: 14px !default;
 $--checkbox-bordered-medium-input-width: 14px !default;
 /// height||Other|4
@@ -252,10 +253,10 @@ $--radio-checked-icon-color: $--color-primary !default;
 $--radio-input-border-color-hover: $--color-primary !default;
 
 $--radio-bordered-height: 40px !default;
-$--radio-bordered-padding: 12px 20px 0 10px !default;
-$--radio-bordered-medium-padding: 10px 20px 0 10px !default;
-$--radio-bordered-small-padding: 8px 15px 0 10px !default;
-$--radio-bordered-mini-padding: 6px 15px 0 10px !default;
+$--radio-bordered-padding: 12px 16px 0 12px !default;
+$--radio-bordered-medium-padding: 8px 16px 0 12px !default;
+$--radio-bordered-small-padding: 8px 12px 0 8px !default;
+$--radio-bordered-mini-padding: 4px 12px 0 8px !default;
 $--radio-bordered-medium-input-height: 14px !default;
 $--radio-bordered-medium-input-width: 14px !default;
 $--radio-bordered-medium-height: 36px !default;
@@ -285,7 +286,7 @@ $--select-font-size: $--font-size-base !default;
 $--select-close-hover-color: $--color-text-secondary !default;
 
 $--select-input-color: $--color-text-placeholder !default;
-$--select-multiple-input-color: #666 !default;
+$--select-multiple-input-color: $--color-text-secondary !default;
 /// color||Color|0
 $--select-input-focus-border-color: $--color-primary !default;
 /// fontSize||Font|1
@@ -307,11 +308,11 @@ $--select-group-font-size: 12px !default;
 
 $--select-dropdown-background: $--color-white !default;
 $--select-dropdown-shadow: $--box-shadow-light !default;
-$--select-dropdown-empty-color: #999 !default;
+$--select-dropdown-empty-color: $--color-text-secondary !default;
 /// height||Other|4
 $--select-dropdown-max-height: 274px !default;
 $--select-dropdown-padding: 6px 0 !default;
-$--select-dropdown-empty-padding: 10px 0 !default;
+$--select-dropdown-empty-padding: 8px 0 !default;
 $--select-dropdown-border: solid 1px $--border-color-light !default;
 
 /* Alert
@@ -343,16 +344,16 @@ $--alert-icon-large-size: 28px !default;
 /// color||Color|0
 $--messagebox-title-color: $--color-text-primary !default;
 $--msgbox-width: 420px !default;
-$--msgbox-border-radius: 4px !default;
+$--msgbox-border-radius: 12px !default;
 /// fontSize||Font|1
-$--messagebox-font-size: $--font-size-large !default;
+$--messagebox-font-size: $--font-size-medium !default;
 /// fontSize||Font|1
 $--messagebox-content-font-size: $--font-size-base !default;
 /// color||Color|0
 $--messagebox-content-color: $--color-text-regular !default;
 /// fontSize||Font|1
 $--messagebox-error-font-size: 12px !default;
-$--msgbox-padding-primary: 15px !default;
+$--msgbox-padding-primary: 16px !default;
 /// color||Color|0
 $--messagebox-success-color: $--color-success !default;
 /// color||Color|0
@@ -366,8 +367,8 @@ $--messagebox-danger-color: $--color-danger !default;
 -------------------------- */
 $--message-shadow: $--box-shadow-base !default;
 $--message-min-width: 380px !default;
-$--message-background-color: #edf2fc !default;
-$--message-padding: 15px 15px 15px 20px !default;
+$--message-background-color: $--background-color-base !default;
+$--message-padding: 16px !default;
 /// color||Color|0
 $--message-close-icon-color: $--color-text-placeholder !default;
 /// height||Other|4
@@ -388,14 +389,14 @@ $--message-danger-font-color: $--color-danger !default;
 -------------------------- */
 $--notification-width: 330px !default;
 /// padding||Spacing|3
-$--notification-padding: 14px 26px 14px 13px !default;
+$--notification-padding: 16px 24px 16px 16px !default;
 $--notification-radius: 8px !default;
 $--notification-shadow: $--box-shadow-light !default;
 /// color||Color|0
 $--notification-border-color: $--border-color-lighter !default;
 $--notification-icon-size: 24px !default;
 $--notification-close-font-size: $--message-close-size !default;
-$--notification-group-margin-left: 13px !default;
+$--notification-group-margin-left: 12px !default;
 $--notification-group-margin-right: 8px !default;
 /// fontSize||Font|1
 $--notification-content-font-size: $--font-size-base !default;
@@ -495,7 +496,7 @@ $--group-title-width: 66px !default;
 /* Tab
 -------------------------- */
 $--tab-font-size: $--font-size-base !default;
-$--tab-border-line: 1px solid #e4e4e4 !default;
+$--tab-border-line: 1px solid $--border-color-light !default;
 $--tab-header-color-active: $--color-text-secondary !default;
 $--tab-header-color-hover: $--color-text-regular !default;
 $--tab-header-color: $--color-text-regular !default;
@@ -525,22 +526,22 @@ $--button-medium-border-radius: $--border-radius-base !default;
 /// padding||Spacing|3
 $--button-medium-padding-vertical: 10px !default;
 /// padding||Spacing|3
-$--button-medium-padding-horizontal: 20px !default;
+$--button-medium-padding-horizontal: 18px !default;
 
 /// fontSize||Font|1
 $--button-small-font-size: 12px !default;
-$--button-small-border-radius: #{$--border-radius-base - 1} !default;
+$--button-small-border-radius: $--border-radius-small !default;
 /// padding||Spacing|3
 $--button-small-padding-vertical: 9px !default;
 /// padding||Spacing|3
-$--button-small-padding-horizontal: 15px !default;
+$--button-small-padding-horizontal: 16px !default;
 /// fontSize||Font|1
 $--button-mini-font-size: 12px !default;
-$--button-mini-border-radius: #{$--border-radius-base - 1} !default;
+$--button-mini-border-radius: $--border-radius-small !default;
 /// padding||Spacing|3
 $--button-mini-padding-vertical: 7px !default;
 /// padding||Spacing|3
-$--button-mini-padding-horizontal: 15px !default;
+$--button-mini-padding-horizontal: 12px !default;
 
 /// color||Color|0
 $--button-default-font-color: $--color-text-regular !default;
@@ -587,8 +588,8 @@ $--button-info-font-color: $--color-white !default;
 /// color||Color|0
 $--button-info-background-color: $--color-info !default;
 
-$--button-hover-tint-percent: 20% !default;
-$--button-active-shade-percent: 10% !default;
+$--button-hover-tint-percent: 0% !default;
+$--button-active-shade-percent: 16% !default;
 
 
 /* cascader
@@ -603,6 +604,7 @@ $--switch-on-color: $--color-primary !default;
 $--switch-off-color: $--border-color-base !default;
 /// fontSize||Font|1
 $--switch-font-size: $--font-size-base !default;
+// Pill radius is intentional for switch geometry.
 $--switch-core-border-radius: 10px !default;
 // height||Other|4 TODO: width 代码写死的40px 所以下面这三个属性都没意义
 $--switch-width: 40px !default;
@@ -616,13 +618,13 @@ $--switch-button-size: 16px !default;
 $--dialog-background-color: $--color-white !default;
 $--dialog-box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3) !default;
 /// fontSize||Font|1
-$--dialog-title-font-size: $--font-size-large !default;
+$--dialog-title-font-size: $--font-size-medium !default;
 /// fontSize||Font|1
 $--dialog-content-font-size: 14px !default;
 /// fontLineHeight||LineHeight|2
 $--dialog-font-line-height: $--font-line-height-primary !default;
 /// padding||Spacing|3
-$--dialog-padding-primary: 20px !default;
+$--dialog-padding-primary: 24px !default;
 
 /* Table
 -------------------------- */
@@ -648,7 +650,7 @@ $--pagination-font-size: 13px !default;
 $--pagination-background-color: $--color-white !default;
 /// color||Color|0
 $--pagination-font-color: $--color-text-primary !default;
-$--pagination-border-radius: 3px !default;
+$--pagination-border-radius: $--border-radius-small !default;
 /// color||Color|0
 $--pagination-button-color: $--color-text-primary !default;
 /// height||Other|4
@@ -680,7 +682,7 @@ $--popover-border-color: $--border-color-lighter !default;
 $--popover-arrow-size: 6px !default;
 /// padding||Spacing|3
 $--popover-padding: 12px !default;
-$--popover-padding-large: 18px 20px !default;
+$--popover-padding-large: 16px 24px !default;
 /// fontSize||Font|1
 $--popover-title-font-size: 16px !default;
 /// color||Color|0
@@ -698,7 +700,7 @@ $--tooltip-font-size: 12px !default;
 $--tooltip-border-color: $--color-text-primary !default;
 $--tooltip-arrow-size: 6px !default;
 /// padding||Spacing|3
-$--tooltip-padding: 10px !default;
+$--tooltip-padding: 8px !default;
 
 /* Tag
 -------------------------- */
@@ -715,7 +717,7 @@ $--tag-danger-color: $--color-danger !default;
 /// fontSize||Font|1
 $--tag-font-size: 12px !default;
 $--tag-border-radius: 4px !default;
-$--tag-padding: 0 10px !default;
+$--tag-padding: 0 12px !default;
 
 /* Tree
 -------------------------- */
@@ -736,7 +738,7 @@ $--dropdown-menuItem-hover-color: $--link-color !default;
 -------------------------- */
 /// color||Color|0
 $--badge-background-color: $--color-danger !default;
-$--badge-radius: 10px !default;
+$--badge-radius: 24px !default;
 /// fontSize||Font|1
 $--badge-font-size: 12px !default;
 /// padding||Spacing|3
@@ -748,9 +750,9 @@ $--badge-size: 18px !default;
 --------------------------*/
 /// color||Color|0
 $--card-border-color: $--border-color-lighter !default;
-$--card-border-radius: 4px !default;
+$--card-border-radius: 8px !default;
 /// padding||Spacing|3
-$--card-padding: 20px !default;
+$--card-padding: 16px !default;
 
 /* Slider
 --------------------------*/
@@ -762,7 +764,7 @@ $--slider-button-hover-color: mix($--color-primary, black, 97%) !default;
 $--slider-stop-background-color: $--color-white !default;
 $--slider-disable-color: $--color-text-placeholder !default;
 $--slider-margin: 16px 0 !default;
-$--slider-border-radius: 3px !default;
+$--slider-border-radius: $--border-radius-small !default;
 /// height|1|Other|4
 $--slider-height: 6px !default;
 /// height||Other|4
@@ -774,7 +776,7 @@ $--slider-button-wrapper-offset: -15px !default;
 --------------------------*/
 $--steps-border-color: $--disabled-border-base !default;
 $--steps-border-radius: 4px !default;
-$--steps-padding: 20px !default;
+$--steps-padding: 16px !default;
 
 /* Menu
 --------------------------*/
@@ -806,7 +808,7 @@ $--datepicker-off-font-color: $--color-text-placeholder !default;
 $--datepicker-header-font-color: $--color-text-regular !default;
 $--datepicker-icon-color: $--color-text-primary !default;
 $--datepicker-border-color: $--disabled-border-base !default;
-$--datepicker-inner-border-color: #e4e4e4 !default;
+$--datepicker-inner-border-color: $--border-color-light !default;
 /// color||Color|0
 $--datepicker-inrange-background-color: $--border-color-extra-light !default;
 /// color||Color|0
@@ -884,15 +886,15 @@ $--transfer-filter-height: 32px !default;
 
 /* Header
   --------------------------*/
-$--header-padding: 0 20px !default;
+$--header-padding: 0 16px !default;
 
 /* Footer
 --------------------------*/
-$--footer-padding: 0 20px !default;
+$--footer-padding: 0 16px !default;
 
 /* Main
 --------------------------*/
-$--main-padding: 20px !default;
+$--main-padding: 16px !default;
 
 /* Timeline
 --------------------------*/
@@ -949,7 +951,7 @@ $--form-label-font-size: $--font-size-base !default;
 /// color||Color|0
 $--avatar-font-color: #fff !default;
 /// color||Color|0
-$--avatar-background-color: #C0C4CC !default;
+$--avatar-background-color: $--color-info-light !default;
 /// fontSize||Font Size|1
 $--avatar-text-font-size: 14px !default;
 /// fontSize||Font Size|1
@@ -967,15 +969,15 @@ $--avatar-small-size: 28px !default;
 -------------------------- */
 $--empty-padding: 40px 0 !default;
 $--empty-image-width: 160px !default;
-$--empty-description-margin-top: 20px !default;
-$--empty-bottom-margin-top: 20px !default;
+$--empty-description-margin-top: 16px !default;
+$--empty-bottom-margin-top: 16px !default;
 
 /* Descriptions
 -------------------------- */
-$--descriptions-header-margin-bottom: 20px !default;
+$--descriptions-header-margin-bottom: 16px !default;
 $--descriptions-title-font-size: 16px !default;
 $--descriptions-table-border: 1px solid $--border-color-lighter !default;
-$--descriptions-item-bordered-label-background: #fafafa !default;
+$--descriptions-item-bordered-label-background: $--background-color-base !default;
 
 /* Skeleton 
 --------------------------*/
@@ -988,12 +990,12 @@ $--svg-monochrome-grey: #DCDDE0 !default;
 
 /* Result
 -------------------------- */
-$--result-padding: 40px 30px !default;
+$--result-padding: 32px 24px !default;
 $--result-icon-font-size: 64px !default;
-$--result-title-font-size: 20px !default;
-$--result-title-margin-top: 20px !default;
-$--result-subtitle-margin-top: 10px !default;
-$--result-extra-margin-top: 30px !default;
+$--result-title-font-size: $--font-size-large !default;
+$--result-title-margin-top: 16px !default;
+$--result-subtitle-margin-top: 8px !default;
+$--result-extra-margin-top: 24px !default;
 $--result-info-color: $--color-info !default;
 $--result-success-color: $--color-success !default;
 $--result-warning-color: $--color-warning !default;
